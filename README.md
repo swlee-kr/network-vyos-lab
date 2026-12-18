@@ -3,7 +3,6 @@
 VirtualBox 위에 **VyOS 라우터**와 **Ubuntu 서버 3대**로 가상 네트워크를 만들고, 그 위에 **DNS · HTTP · Mail 서버**를 올려 동작을 검증한 컴퓨터네트워크 텀프로젝트입니다.
 라우터 1대짜리 단일 네트워크(Network 1)에서 시작해, 라우터 3대 구성(Network 2)에서 **RIP · OSPF · BGP · Static** 라우팅을 각각 적용하고 링크 장애 시 경로가 어떻게 바뀌는지까지 확인했습니다.
 
-> 부경대학교 컴퓨터네트워크(2024-2학기) Term Project · 이성우
 > 발생했던 문제와 해결 과정은 **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** 에 따로 정리했습니다.
 
 ## 한눈에 보기
